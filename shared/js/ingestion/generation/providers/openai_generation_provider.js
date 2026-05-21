@@ -6,9 +6,7 @@ const OpenAI =
 const client =
   new OpenAI({
 
-    apiKey:
-      process.env.REMOVEDlT6bKbEmDqQJRlLbhj5i3OujsDlAIDkW05pnaoBtoXDf4G6vTDfLzSUmGlmrGyz5-wplGqLd0FT3BlbkFJEUnEw6EB5sMG7-8qa8tnCUAfIj8mI2X9JYMjNNPoZSVA3oh3qo_UCWNWAKRKJFz59LldyQpLoA
-  });
+const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 
 async function generateText({
 
